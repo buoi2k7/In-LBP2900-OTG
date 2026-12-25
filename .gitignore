@@ -1,0 +1,25 @@
+# Build artifacts and dependencies
+build/
+*.apk
+*.aab
+*.dex
+*.jar
+*.so
+*.zip
+
+# Signing keys and secrets (never commit!)
+*.p12
+*.jks
+*.keystore
+local.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

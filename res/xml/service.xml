@@ -1,0 +1,1 @@
+<print-service xmlns:android="http://schemas.android.com/apk/res/android" android:vendor="In Nét" android:settingsActivity="vn.innet.usb.Home" android:addPrintersActivity="vn.innet.usb.Home"/>
